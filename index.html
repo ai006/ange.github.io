@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ange-Thierry Ishimwe | Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-container">
+
+      <div class="profile-image">
+        <img src="ange.jpg" alt="Ange-Thierry Ishimwe">
+      </div>
+
+      <div class="profile-info">
+        <h1>Ange-Thierry Ishimwe</h1>
+
+        <p>
+          PhD in Electrical and Computer Engineering<br>
+          University of Colorado Boulder
+        </p>
+
+        <p>
+          CPU Microarchitecture | Performance Modeling | Security | Compilers
+        </p>
+
+        <p>
+          <a href="mailto:ange-thierry.ishimwe@colorado.edu">Email</a> |
+          <a href="https://linkedin.com/in/ange-thierry-ishimwe-202082139" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
+          <a href="https://github.com/ai006" target="_blank" rel="noopener noreferrer">GitHub</a> |
+          <a href="Ange_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a> |
+          <a href="Ange_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a> |
+          <a href="https://scholar.google.com/citations?user=kLwP1NYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        </p>
+      </div>
+
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html" class="active">About</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="projects.html">Projects</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="skills.html">Skills</a>
+  </nav>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+
+      <div class="card">
+        <p>
+          I am a PhD graduate in Electrical and Computer Engineering from the
+          University of Colorado Boulder, where I also earned my Master's degree.
+          Prior to that, I received my Honors Bachelor of Science in Computer
+          Engineering from the University of Arkansas.
+        </p>
+
+        <p>
+          My work focuses on CPU microarchitecture, performance modeling, computer 
+          architecture security, and compilers. I have developed defenses against 
+          transient execution attacks (e.g., Spectre), extended Clang/LLVM with custom 
+          instructions and compiler passes, modeled secure branch and memory prediction
+          mechanisms in gem5, and designed FPGA-based accelerators.
+        </p>
+      </div>
+    </section>
+
+    <section id="highlights" class="highlights">
+      <h2>Selected Highlights</h2>
+
+      <div class="card">
+        <ul>
+          <li>
+            Authored peer-reviewed publications spanning CPU security,
+            microarchitecture, compilers, secure memory, and
+            acceleration.
+          </li>
+
+          <li>
+            Designed and implemented novel CPU microarchitectural mechanisms
+            in gem5, including secure branch and memory dependence predictors, 
+            load-store unit enhancements, and hardware defenses against transient
+            execution attacks.
+          </li>
+
+          <li>
+            Extended Clang/LLVM with custom RISC-V instructions and compiler
+            analyses that communicate program memory behavior to hardware through
+            ISA extensions to strengthen memory safety.
+          </li>
+
+          <li>
+            Developed a machine-learning-based pruning strategy for Souper, a synthesis-driven
+            superoptimizer for LLVM IR, by creating custom datasets, training predictive 
+            models in Python, and deploying the models for inference in Souper's C++ codebase using ONNX 
+            Runtime.
+          </li>
+
+          <li>
+            Built a multi-pass Python to x86 compiler implementing parsing,
+            liveness analysis, interference graph, graph coloring
+            register allocation, spill code insertion, and code generation.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="explore">
+      <h2>Explore More</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">🔬</div>
+          <h3>Research Projects</h3>
+          <p>
+            Secure CPU microarchitecture, defenses against transient execution attacks,
+            and FPGA-based accelerators.
+          </p>
+          <p>
+            <a href="research.html">View research projects</a>
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">📄</div>
+          <h3>Publications</h3>
+          <p>
+            Peer-reviewed work in computer architecture, secure memory,
+            compiler optimization, and hardware acceleration.
+          </p>
+          <p>
+            <a href="publications.html">View publications</a>
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🎓</div>
+          <h3>Teaching</h3>
+          <p>
+            Teaching assistant experience in computer organization, advanced
+            computer architecture, and digital design.
+          </p>
+          <p>
+            <a href="teaching.html">View teaching experience</a>
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Technical Skills</h3>
+          <p>
+            Tools and expertise across CPU modeling, LLVM, gem5, FPGA design,
+            machine learning, and systems programming.
+          </p>
+          <p>
+            <a href="skills.html">View technical expertise</a>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <div class="card">
+        <p>
+          I am interested in roles related to CPU architecture, performance
+          modeling, compiler hardware co-design, secure processor design, and
+          systems research.
+        </p>
+
+        <p>
+          Email:
+          <a href="mailto:ange-thierry.ishimwe@colorado.edu">
+            ange-thierry.ishimwe@colorado.edu
+          </a>
+        </p>
+
+        <p>
+          LinkedIn:
+          <a href="https://linkedin.com/in/ange-thierry-ishimwe-202082139" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/ange-thierry-ishimwe-202082139
+          </a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Ange-Thierry Ishimwe</p>
+  </footer>
+
+</body>
+</html>
