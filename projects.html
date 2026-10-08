@@ -20,16 +20,11 @@
         <h1>Ange-Thierry Ishimwe</h1>
 
         <p>
-            PhD in Electrical and Computer Engineering<br>
-            University of Colorado Boulder
-        </p>
-
-        <p>
             CPU Microarchitecture | Performance Modeling | Security | Compilers
         </p>
 
         <p>
-            <a href="mailto:ange-thierry.ishimwe@colorado.edu">Email</a> |
+            <a href="mailto:thierry.ishimwe@gmail.com">Email</a> |
             <a href="https://linkedin.com/in/ange-thierry-ishimwe-202082139" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
             <a href="https://github.com/ai006" target="_blank" rel="noopener noreferrer">GitHub</a> |
             <a href="Ange_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a> |
@@ -43,19 +38,31 @@
 
   <nav>
     <a href="index.html">About</a>
-    <a href="research.html">Research</a>
     <a href="publications.html">Publications</a>
     <a href="projects.html" class="active">Projects</a>
     <a href="teaching.html">Teaching</a>
-    <a href="skills.html">Skills</a>
   </nav>
 
-  <main>
+  <main class="projects">
     <h2>Projects</h2>
 
-    <div class="intro">
+    <div class="card">
+      <div class="project-header">
+        <img src="project-images/xcutecore.svg" alt="xCuteCore CPU chip icon" class="project-thumb">
+        <h3>
+          <a href="https://github.com/ai006/xcutecore" target="_blank" rel="noopener noreferrer">
+            xCuteCore
+          </a>
+        </h3>
+      </div>
+
+      <p class="tags">
+        <strong>Tech Stack:</strong> C++, CMake, RISC-V Assembly
+      </p>
+
       <p>
-        Personal projects spanning full-stack mobile apps and games.
+        A RISC-V RV32I CPU model in C++20, built step by step from a single-cycle CPU
+        into a cycle-level five-stage pipeline with branch prediction and caches.
       </p>
     </div>
 
@@ -64,18 +71,13 @@
         <img src="project-images/fibi.png" alt="FIBI app icon" class="project-thumb">
         <h3>
           <a href="https://github.com/ai006/FIBI" target="_blank" rel="noopener noreferrer">
-            FIBI — International Student Career Platform
+            FIBI
           </a>
         </h3>
       </div>
 
       <p class="tags">
-        <strong>Tech Stack: </strong>
-        <span>React Native</span>
-        <span>Node.js</span>
-        <span>MongoDB</span>
-        <span>React</span>
-        <span>Expo</span>
+        <strong>Tech Stack:</strong> React Native, Node.js, MongoDB, React, Expo
       </p>
 
       <p>
@@ -85,64 +87,40 @@
         undergraduate and graduate levels, along with general resources for
         international students.
       </p>
-
-      <ul>
-        <li>Mobile client built with React Native and published on the App Store and Google Play.</li>
-        <li>REST API deployed on Heroku with a MongoDB cloud database.</li>
-        <li>React-based admin client for managing jobs, news, and forum content.</li>
-        <li>Features job listings, news, and a community forum with major and topic filters.</li>
-      </ul>
     </div>
 
     <div class="card">
       <div class="project-header">
         <img src="project-images/chess.png" alt="Chess king piece" class="project-thumb">
         <h3>
-          <a href="https://github.com/ai006/CHESS" target="_blank" rel="noopener noreferrer">
-            CHESS — Game Replay &amp; Visualization
+          <a href="https://github.com/ai006/CHESS_walkthrough" target="_blank" rel="noopener noreferrer">
+            CHESS_walkthrough
           </a>
         </h3>
       </div>
 
       <p class="tags">
-        <strong>Tech Stack: </strong>
-        <span>Python</span>
-        <span>Pygame</span>
-        <span>python-chess</span>
-        <span>PGN</span>
+        <strong>Tech Stack:</strong> Python, Pygame, python-chess, PGN
       </p>
 
       <p>
-        A Pygame chess application that replays master-level games from PGN files
-        with animated piece movement, game metadata cards, sound effects, and
-        background music. Extends an open-source chess UI with automated replay by
-        converting PGN moves into simulated mouse drag events.
+        Chess_walkthrough automatically replays chess games from PGN files in Pygame.
+        Pieces are moved with simulated mouse drags, and a card shows the players and ratings.
       </p>
-
-      <ul>
-        <li>Replays tournament games with animated dragging and match outcome overlays.</li>
-        <li>Displays event name, players, Elo ratings, and date in a side panel.</li>
-        <li>Supports manual play with valid-move highlighting, castling, en passant, and promotion.</li>
-        <li>Includes PGN tooling to split bulk databases into individual game files.</li>
-      </ul>
     </div>
 
     <div class="card">
       <div class="project-header">
         <img src="project-images/gr8des.png" alt="Gr8des app icon" class="project-thumb">
         <h3>
-          <a href="https://github.com/ai006/Gr8des_AndroidApp" target="_blank" rel="noopener noreferrer">
-            Gr8des — Android Grade Tracker
+          <a href="https://github.com/ai006/Gr8des" target="_blank" rel="noopener noreferrer">
+            Gr8des
           </a>
         </h3>
       </div>
 
       <p class="tags">
-        <strong>Tech Stack: </strong>
-        <span>Java</span>
-        <span>Android</span>
-        <span>JSON</span>
-        <span>Gradle</span>
+        <strong>Tech Stack:</strong> Java, Android, JSON, Gradle
       </p>
 
       <p>
@@ -150,46 +128,26 @@
         five courses. Built as a personal grade tracker with a simple single-activity,
         multi-fragment architecture and local JSON persistence.
       </p>
-
-      <ul>
-        <li>Tracks up to six weighted grade categories per course with live percentage and letter grade updates.</li>
-        <li>Uses a navigation drawer to switch between course screens and custom course names.</li>
-        <li>Persists all data locally and restores it on launch.</li>
-        <li>Provides reset functionality to clear saved grades and restore defaults.</li>
-      </ul>
     </div>
 
     <div class="card">
       <div class="project-header">
         <img src="project-images/supermario.png" alt="Super Mario Python Vegeta sprite" class="project-thumb">
         <h3>
-          <a href="https://github.com/ai006/SuperMario_Python" target="_blank" rel="noopener noreferrer">
-            Super Mario Python — Platformer Game
+          <a href="https://github.com/ai006/Super_Mario_Game" target="_blank" rel="noopener noreferrer">
+            Super_Mario_Game
           </a>
         </h3>
       </div>
 
       <p class="tags">
-        <strong>Tech Stack: </strong>
-        <span>Python</span>
-        <span>Pygame</span>
-        <span>MVC</span>
-        <span>Object-Oriented Design</span>
+        <strong>Tech Stack:</strong> Python, Pygame, MVC, Object-Oriented Design
       </p>
 
       <p>
-        A Super Mario Bros–style side-scrolling platformer built with Python and Pygame,
-        featuring a Model–View–Controller layout and polymorphism through a shared
-        Sprite base class. The player is rendered with custom Vegeta sprite animations
-        instead of the classic Mario character.
+        A small demo of the popular video game super mario in python3. The code uses
+        some form of polymorphism to handle collision.
       </p>
-
-      <ul>
-        <li>Implements side-scrolling movement with gravity, jumping, and keyboard controls.</li>
-        <li>Includes Goomba enemies, arcing fireballs, and pipe obstacles with AABB collision detection.</li>
-        <li>Uses polymorphic sprite classes so each entity handles its own drawing, movement, and collisions.</li>
-        <li>Supports stomping enemies and fireball hits with animated feedback before removal.</li>
-      </ul>
     </div>
 
   </main>
