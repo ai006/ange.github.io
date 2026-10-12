@@ -48,6 +48,29 @@
 
     <div class="card">
       <div class="project-header">
+        <img src="project-images/ssbp.svg" alt="SSBP CPU chip icon" class="project-thumb">
+        <h3>
+          <a href="https://github.com/ai006/gem5-memdep-predictor/tree/ssbp" target="_blank" rel="noopener noreferrer">
+            AMD Speculative Store Bypass Predictor Model in gem5
+          </a>
+        </h3>
+      </div>
+
+      <p class="tags">
+        <strong>Tech Stack:</strong> C++, Python, gem5, SCons, GoogleTest
+      </p>
+
+      <p>
+        A performance model of AMD Zen 3's Speculative Store Bypass Predictor (SSBP)
+        in gem5's out-of-order CPU, built from reverse-engineered behavior published at
+        HPCA 2024. Evaluated on SPEC CPU2017 in full-system x86 simulation: with 2–8
+        workloads sharing a core, SSBP adds at most 1.1% cycles over gem5's default
+        store-set predictor, while SSBD (the Spectre-V4 mitigation) adds 9–12%.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="project-header">
         <img src="project-images/xcutecore.svg" alt="xCuteCore CPU chip icon" class="project-thumb">
         <h3>
           <a href="https://github.com/ai006/xcutecore" target="_blank" rel="noopener noreferrer">
